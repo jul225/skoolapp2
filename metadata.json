@@ -1,0 +1,7 @@
+{
+  "name": "SkoolApp 10.0",
+  "description": "ERP Éducatif SaaS Multi-Tenant - Gestion scolaire, financière et pédagogique.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
